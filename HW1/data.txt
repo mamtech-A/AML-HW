@@ -1,0 +1,22 @@
+COURSES
+CS101,Introduction to Programming,3
+MATH201,Calculus I,4
+ENG101,English Composition,3
+PHY101,Physics I,4
+CS201,Data Structures,3
+STUDENTS
+S001,John Doe,john@university.edu
+GRADES,S001,CS101,85.0,90.0,88.0
+GRADES,S001,MATH201,92.0,87.0,95.0
+S002,Jane Smith,jane@university.edu
+GRADES,S002,CS101,78.0,82.0,85.0
+GRADES,S002,ENG101,90.0,88.0,92.0
+S003,Bob Johnson,bob@university.edu
+GRADES,S003,MATH201,75.0,78.0,80.0
+GRADES,S003,PHY101,82.0,85.0,88.0
+S004,Alice Williams,alice@university.edu
+GRADES,S004,CS101,95.0,92.0,98.0
+GRADES,S004,CS201,88.0,90.0,85.0
+S005,Charlie Brown,charlie@university.edu
+GRADES,S005,ENG101,70.0,72.0,75.0
+GRADES,S005,PHY101,65.0,68.0,70.0
